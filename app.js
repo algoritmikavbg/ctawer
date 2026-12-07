@@ -8,10 +8,14 @@ const rules = [
 ];
 
 let current = -1;
+const ruleEl = document.getElementById('rule');
+const btn = document.getElementById('next-rule');
 
-document.getElementById('next-rule').addEventListener('click', () => {
-  let i = current;
-  while (i === current) i = Math.floor(Math.random() * rules.length);
-  current = i;
-  document.getElementById('rule').textContent = rules[i];
-});
+if (btn && ruleEl) {
+  btn.addEventListener('click', () => {
+    let i = Math.floor(Math.random() * rules.length);
+    if (i === current) i = (i + 1) % rules.length;
+    current = i;
+    ruleEl.textContent = rules[i];
+  });
+}

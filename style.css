@@ -9,3 +9,74 @@ th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #E5E1EC;
 th { color: #6B6B76; font-weight: 600; }
 #rule { font-size: 1.15rem; min-height: 1.5em; }
 button { font: inherit; padding: 10px 16px; border-radius: 8px; border: 2px solid #833AE0; background: #833AE0; color: #fff; cursor: pointer; }
+
+/* ===== Адаптация под смартфоны ===== */
+
+/* Планшеты и небольшие ноутбуки */
+@media (max-width: 1024px) {
+  .page {
+    width: auto;
+    max-width: 960px;
+    margin: 16px;
+    box-sizing: border-box;
+  }
+}
+
+/* Телефоны (iPhone 16 Pro = 402px, iPhone SE = 375px и т.д.) */
+@media (max-width: 600px) {
+  .page {
+    width: auto;
+    margin: 12px;
+    padding: 20px 16px;
+    border-radius: 12px;
+    box-sizing: border-box;
+  }
+
+  header {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-size: 1.15rem;
+    margin: 20px 0 10px;
+  }
+
+  table {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+
+  th, td {
+    padding: 8px 6px;
+    vertical-align: top;
+    word-break: break-word;
+  }
+
+  #rule {
+    font-size: 1.05rem;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 1rem;
+  }
+}
+
+/* Очень узкие экраны (iPhone SE 1st gen, 320px) */
+@media (max-width: 360px) {
+  h1 { font-size: 1.3rem; }
+  th, td { padding: 6px 4px; font-size: 0.9rem; }
+}
