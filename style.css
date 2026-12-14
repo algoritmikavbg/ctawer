@@ -10,6 +10,30 @@ th { color: #6B6B76; font-weight: 600; }
 #rule { font-size: 1.15rem; min-height: 1.5em; }
 button { font: inherit; padding: 10px 16px; border-radius: 8px; border: 2px solid #833AE0; background: #833AE0; color: #fff; cursor: pointer; }
 
+/* ===== Вкладки ===== */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid #E5E1EC;
+  padding-bottom: 8px;
+}
+.tab {
+  text-decoration: none;
+  color: #833AE0;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.tab:hover {
+  background: #F5F0FC;
+}
+.tab.active {
+  background: #833AE0;
+  color: #fff;
+}
+
 /* ===== Адаптация под смартфоны ===== */
 
 /* Планшеты и небольшие ноутбуки */
@@ -73,10 +97,26 @@ button { font: inherit; padding: 10px 16px; border-radius: 8px; border: 2px soli
     padding: 14px 16px;
     font-size: 1rem;
   }
+
+  /* Вкладки на телефоне */
+  .tabs {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tab {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
 }
 
 /* Очень узкие экраны (iPhone SE 1st gen, 320px) */
 @media (max-width: 360px) {
   h1 { font-size: 1.3rem; }
   th, td { padding: 6px 4px; font-size: 0.9rem; }
+
+  .tab {
+    padding: 6px 8px;
+    font-size: 0.85rem;
+  }
 }
